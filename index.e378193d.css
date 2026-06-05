@@ -1,0 +1,237 @@
+@import "https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap";
+.header {
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  display: flex;
+  box-shadow: 0 2px 4px #0000000d;
+}
+
+.header__logo-image {
+  display: block;
+}
+
+.header__menu-list {
+  align-items: center;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.header__menu-item {
+  text-transform: uppercase;
+  margin: 0 10px;
+}
+
+.header__menu-item:first-child {
+  margin-left: 0;
+}
+
+.header__menu-item:last-child {
+  margin-right: 0;
+}
+
+.header__menu-link {
+  color: #060b35;
+  height: 60px;
+  line-height: 60px;
+  text-decoration: none;
+  transition: all .3s;
+  display: inline-block;
+}
+
+.header__menu-link:hover {
+  color: #00acdc;
+}
+
+.is-active {
+  color: #00acdc;
+  position: relative;
+}
+
+.is-active:after {
+  content: "";
+  background: #00acdc;
+  border-radius: 8px;
+  width: 100%;
+  height: 4px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.stars {
+  height: 16px;
+  display: flex;
+}
+
+.stars__star {
+  background-image: url("star.fa806e3c.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 16px;
+  margin-inline: 2px;
+}
+
+.stars__star:first-child {
+  margin-left: 0;
+}
+
+.stars__star:last-child {
+  margin-right: 0;
+}
+
+.stars--0 .stars__star:nth-child(-n), .stars--1 .stars__star:nth-child(-n+1), .stars--2 .stars__star:nth-child(-n+2), .stars--3 .stars__star:nth-child(-n+3), .stars--4 .stars__star:nth-child(-n+4), .stars--5 .stars__star:nth-child(-n+5) {
+  background-image: url("star-active.2be54011.svg");
+}
+
+.card {
+  box-sizing: border-box;
+  border: 1px solid #f3f3f3;
+  border-radius: 5px;
+  flex-direction: column;
+  align-items: center;
+  width: 200px;
+  padding: 32px 16px 16px;
+  transition: all .3s;
+  display: flex;
+}
+
+.card__title-name {
+  font-size: 12px;
+  font-weight: 500;
+  transition: all .3s;
+}
+
+.card__title-code {
+  color: #616070;
+  margin-top: 4px;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 14px;
+}
+
+.card__image {
+  width: 160px;
+  height: 134px;
+  display: block;
+}
+
+.card__content {
+  margin-top: 40px;
+}
+
+.card__rating {
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  display: flex;
+}
+
+.card__reviews {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 100%;
+  display: block;
+}
+
+.card__info {
+  color: #616070;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  font-size: 12px;
+  font-weight: 400;
+  display: flex;
+}
+
+.card__price {
+  color: #060b35;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.card__buy-button {
+  margin-top: 16px;
+}
+
+.card:hover {
+  transform: scale(1.2);
+}
+
+.card:hover .card__title-name {
+  color: #34568b;
+}
+
+.buy-button {
+  box-sizing: border-box;
+  color: #fff;
+  text-transform: uppercase;
+  background-color: #00acdc;
+  border: 1px solid #00acdc;
+  border-radius: 5px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all .3s;
+  display: flex;
+}
+
+.buy-button:hover {
+  color: #00acdc;
+  background: #fff;
+}
+
+.main {
+  justify-content: center;
+  align-items: center;
+  padding: 50px 40px;
+  display: flex;
+}
+
+.main__cards {
+  gap: 46px 48px;
+  display: grid;
+}
+
+@media (width <= 487px) {
+  .main__cards {
+    grid-template-columns: repeat(1, 200px);
+  }
+}
+
+@media (width >= 488px) {
+  .main__cards {
+    grid-template-columns: repeat(2, 200px);
+  }
+}
+
+@media (width >= 768px) {
+  .main__cards {
+    grid-template-columns: repeat(3, 200px);
+  }
+}
+
+@media (width >= 1024px) {
+  .main__cards {
+    grid-template-columns: repeat(4, 200px);
+  }
+}
+
+body, html, header, div, nav, ul, p {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #060b35;
+  font-family: Roboto, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+/*# sourceMappingURL=index.e378193d.css.map */
